@@ -1,0 +1,15 @@
+{
+  "schema": "modporter.neo1211-candidate-record.v1",
+  "passed": true,
+  "target": "neoforge@1.21.1",
+  "modId": "worldedit",
+  "runId": "legacy-all11-e21c723-r2",
+  "generatorVersion": "0.5.0",
+  "generatorCommit": "e21c7233c1e607dc48a1f534fae3248b3d86113e",
+  "gameTests": {
+    "requiredPassed": 1,
+    "total": 1,
+    "logSha256": "3127b17486ff8c8c0b7d4b427f0b5746bd03dc92cdd5f45fa918bd06017268c0"
+  },
+  "scope": "Strict source-project compile, dedicated server, gametest, client boot/world load, and log audit; benchmark harness stripped on export."
+}
