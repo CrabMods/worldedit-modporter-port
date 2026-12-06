@@ -1,0 +1,176 @@
+{
+    "schemaVersion": 2,
+    "generator": {
+        "name": "ModPorter",
+        "version": "0.5.0",
+        "repository": "https://github.com/CrabMods/modporter",
+        "license": "Apache-2.0",
+        "jarFile": "modporter-0.5.0-all.jar",
+        "jarSha256": "0e032289249f1246c31a2c723b74ed24b136bf23559c771280d79bbade16ea94",
+        "distribution": "development"
+    },
+    "candidate": {
+        "modId": "worldedit",
+        "kind": "generated port of a NeoForge 1.21.1 source project without a ModPorter input record"
+    },
+    "inputPort": null,
+    "migration": {
+        "from": "neoforge@1.21.1",
+        "to": "neoforge@26.1.2",
+        "targetLoaderVersion": "26.1.2.126",
+        "rulePack": "neoforge1211-neoforge2612",
+        "validation": "separate exact-artifact strict receipts"
+    },
+    "generatedSupportSources": [
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/block/LegacyStateValues.java",
+            "sha256": "7f4406214ce6c90631f82fd93417b5eee444a7cc8389d18701bfcdfc63865859",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/commands/LegacyCommandBlockOwner.java",
+            "sha256": "c79ea237a772cf572e1c2c3bc0bd1b47c11af566a693a21c45ae4fa65d985496",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/commands/LegacyCommandBlocks.java",
+            "sha256": "fa15fca8ca1825b4cdac80f73ca70d052ab3d28f4b82cf9eccc61a0c62663c29",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/commands/LegacyCommandBlockSource.java",
+            "sha256": "e35cddff0012e96fa1f75e94e9ca5cdf93f3a9ee4661b8765b700fd408b9bd23",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/entity/LegacyEntityData.java",
+            "sha256": "abe64d95a49e11937ba58bbd7c772fe81fb9ff90d4341dd43734a812102a92c4",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/level/LegacyLevelRandomSequences.java",
+            "sha256": "792d0bbc013c5a5d7ce975cbdb338b19d0bcbfe641eafffb7895d9fa4553cb90",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/level/LegacyLevelWeather.java",
+            "sha256": "0df76dbf4cc76d2b8e34e9c0b59dfe27745544c5a3bbe9b42dca7e89425c6f1c",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/mixin/LegacyCommandBlockEntityOwnerMixin.java",
+            "sha256": "f71d7d8bb40167567c1591acaa1affd3a7d969b20664ca8c55cf4591f3631875",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/mixin/LegacyCommandBlockSourceMixin.java",
+            "sha256": "cd85d92354448088e96f4d6687af8d8764325eccf95b752f681b6772d1a545f6",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/mixin/LegacyIntegratedServerStartTickMixin.java",
+            "sha256": "9ef225781a886697d8bb34e31debdee2a564ff9b0aecd08b38cb3c3452404f06",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/mixin/LegacyLevelRandomSequencesMixin.java",
+            "sha256": "cc8103419d850c4e527095e0cef9757a0253ec9ddf4291529b6ec045d9e4f13f",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/mixin/LegacyLootRandomSequenceMixin.java",
+            "sha256": "0134b100a371b589eb1a41892806463b8b30d2e45c324b8192ca02e51a07dc40",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/mixin/LegacyMinecartCommandBlockOwnerMixin.java",
+            "sha256": "05a774b9accd32c3c89795a051a99e3a6427b005eee708e26bf19b2ffbf67737",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/mixin/LegacyRandomCommandMixin.java",
+            "sha256": "2c33f8637a0562c5b8de1e733a528709d36d575a97a73629e837758126d2f6c9",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/mixin/LegacySavedDataStorageAccessor.java",
+            "sha256": "77a2b91239fe6ed6e4dd1e94fec7083640483faeec18234c18eeda74135387c9",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/mixin/LegacyTeleportConnectionMixin.java",
+            "sha256": "e0508f21c11651e042564b143014f8dfcf0e13030af693d5653ffac4218e4607",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/mixin/LegacyTeleportPlayerMixin.java",
+            "sha256": "49a30a9798bac895fe27f80f63fa707ef91b4aeb241045c4c72175bd6f0eb9e5",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/nbt/LegacyNbt.java",
+            "sha256": "651a07a343958e17a00c95a6b1bc69d70dcc6e0234555022a563b5aae38ebbe8",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/nbt/LegacyNbtUuids.java",
+            "sha256": "09b214a73aab4c11f231cf10a6e8fae19d89e1b039957be4137b47e93538ada3",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/nbt/LegacyTagStrings.java",
+            "sha256": "e206d15e1641e93fb9fb7f355d04c9ce9e012e14542207f5cc464342408baf6e",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/network/chat/LegacyComponentJson.java",
+            "sha256": "69dc0382a7855be8a1a366e12a4b0a1d71eb5299f4205b2792e90b68691d00a3",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/network/LegacyPayloadRegistration.java",
+            "sha256": "b476bb4f393d28000dffc0934fff95e66e522b32210bce331dccdb84bbc87a1c",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/recipes/LegacyRecipeOps.java",
+            "sha256": "3c2002e94592d86340434e16bcc93b4740c3f3459b12ca061cdc9fbb0f960151",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/server/LegacyServerPlayers.java",
+            "sha256": "acc52c9b651cc9f9144d2d6f28b2bb19b7c275a82e5be25a0b6c0590c6719ade",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/state/LegacyPropertyIdentity.java",
+            "sha256": "ec406a8a67ae4fdab06e66fe80034f09ba777075fe1d1fb05860329d6f35ff43",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/util/LegacyGsonHelper.java",
+            "sha256": "cc9a3f1e783bd67a62bbf26673e304b3b2b76d06cf0bcd4e9408cf5b60cd3c74",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/world/LegacyBlockEntityData.java",
+            "sha256": "3e5c55c3a7801ba796546b8798ef5383035e02a563d3f76647d02ecf7e8e832b",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/world/LegacyInteractionResults.java",
+            "sha256": "0ca3bb5df9b4389a54e908da2502d5087166baf0af14715531a8bc2216223c2e",
+            "license": "Apache-2.0"
+        },
+        {
+            "path": "src/main/java/com/modporter/generated/worldedit/v2612/world/LegacyItemDescriptions.java",
+            "sha256": "6cd021d8b4bd8b599b87fe0c676cb1f1bd1f370acb177a0beb9c17f030cf6e34",
+            "license": "Apache-2.0"
+        }
+    ],
+    "supportLicense": "Apache-2.0",
+    "policy": {
+        "metadataAndPackagingEditsOnly": false,
+        "modLogicHandPatches": false
+    }
+}

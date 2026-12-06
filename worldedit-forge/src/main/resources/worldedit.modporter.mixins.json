@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.modporter.generated.worldedit.v2612.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["LegacyLevelRandomSequencesMixin", "LegacyLootRandomSequenceMixin", "LegacyRandomCommandMixin", "LegacySavedDataStorageAccessor", "LegacyCommandBlockSourceMixin", "LegacyCommandBlockEntityOwnerMixin", "LegacyMinecartCommandBlockOwnerMixin", "LegacyTeleportConnectionMixin", "LegacyTeleportPlayerMixin"],
+  "client": ["LegacyIntegratedServerStartTickMixin"],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

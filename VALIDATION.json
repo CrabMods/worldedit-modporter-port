@@ -1,0 +1,60 @@
+{
+  "schema": "modporter.neo2612-candidate-strict-checkpoint.v1",
+  "schemaVersion": 2,
+  "passed": true,
+  "target": "neoforge@26.1.2",
+  "modId": "worldedit",
+  "run": "we-fe21c723",
+  "sourceModule": ":worldedit-forge",
+  "archiveTask": ":worldedit-forge:shadowJar",
+  "artifact": {
+    "filename": "worldedit-forge-mc26.1.2-7.2.16-SNAPSHOT-dist.jar",
+    "bytes": 4563426,
+    "sha256": "64bc68e6aefaa3f69a88cb771368edb877dbd8868196c71765634dbc0869a3a2"
+  },
+  "producer": {
+    "filename": "modporter-0.5.0-all.jar",
+    "version": "0.5.0",
+    "sourceCommit": "e21c7233c1e607dc48a1f534fae3248b3d86113e",
+    "sha256": "0e032289249f1246c31a2c723b74ed24b136bf23559c771280d79bbade16ea94"
+  },
+  "receiptSha256": "30bfbdde660c8e47bdce94536e6167d0f45353bf4da30103f41df99cd5693454",
+  "routeLedgerSha256": "77a289f8136a837f9209f786f4f61aacd9428f60f350d35193dd5627e053a79b",
+  "archiveAccounting": {
+    "entries": 2224,
+    "relocatedClass": 274,
+    "relocatedClassCheckSha256": "660d34ced210ec676e21bbf4d5255356e5b178f72a5bb8780b3d8af80b078888"
+  },
+  "metrics": {
+    "upstreamJavaFilesUnchanged": 36,
+    "compiledClassEntries": 134,
+    "packagedResourceEntries": 24
+  },
+  "lanes": {
+    "server": {
+      "passed": true,
+      "receiptSha256": "c06146997a67f901e52851e8c5a9b0bf5069719bd88a31e204a022ee1dbf1c5e",
+      "processStartCount": 1,
+      "worldLoadCount": 1,
+      "scenarioCount": 2,
+      "unknownLogFindingCount": 0
+    },
+    "gametest": {
+      "passed": true,
+      "receiptSha256": "d1fadb9d534ad6e93707398f155059c28574ca14a8b799151ba6faa8c2ea5280",
+      "processStartCount": 1,
+      "worldLoadCount": 1,
+      "scenarioCount": 2,
+      "unknownLogFindingCount": 0
+    },
+    "client": {
+      "passed": true,
+      "receiptSha256": "690d88a976261e272dde518794f3db96571002a23f2d176cfba24af4418865d1",
+      "processStartCount": 1,
+      "worldLoadCount": 1,
+      "scenarioCount": 4,
+      "unknownLogFindingCount": 0
+    }
+  },
+  "scope": "Per-candidate exact-JAR strict checkpoint across ShadowJar relocation build, server, gametest, and client quick-load; benchmark runner clientWorld block stripped on export."
+}
