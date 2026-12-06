@@ -22,7 +22,7 @@ jobs:
           java-version: "21"
       - uses: gradle/actions/setup-gradle@v4
       - name: Build 1.21.1 WorldEdit Forge jar
-        run: ./gradlew :worldedit-forge:shadowJar --no-daemon --console=plain
+        run: ./gradlew :worldedit-forge:jar --no-daemon --console=plain
       - name: Record candidate checksums
         run: |
           (cd worldedit-forge/build/libs && sha256sum *.jar > SHA256SUMS)

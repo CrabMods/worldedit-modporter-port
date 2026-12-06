@@ -31,7 +31,7 @@ Verified in ModPorter `0.5.0`'s strict `11/11` regression run (`legacy-all11-e21
 ## Build Locally (Java 21)
 
 ```sh
-./gradlew :worldedit-forge:shadowJar --no-daemon --console=plain
+./gradlew :worldedit-forge:jar --no-daemon --console=plain
 ```
 
 ## License
