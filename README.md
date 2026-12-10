@@ -1,5 +1,9 @@
 # WorldEdit (Forge Input) — Unofficial ModPorter Port (`26.1.2`)
 
+<!-- modporter-sync:start -->
+Current generated source: [ModPorter v0.5.4](https://github.com/CrabMods/modporter/releases/tag/v0.5.4). See [the refresh record](MODPORTER-SYNC.json) for its source pin and validation digest.
+<!-- modporter-sync:end -->
+
 This repository hosts automated [ModPorter](https://github.com/CrabMods/modporter)
 `0.5.0` migration baselines derived from the **Forge-only WorldEdit input**
 ([`EngineHub/WorldEdit@b04ab0e267285e51bcc064a25cf429f10f9b4aba`](https://github.com/EngineHub/WorldEdit/tree/b04ab0e267285e51bcc064a25cf429f10f9b4aba)).
