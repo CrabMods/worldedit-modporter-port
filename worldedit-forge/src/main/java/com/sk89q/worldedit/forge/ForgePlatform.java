@@ -58,6 +58,7 @@ import javax.annotation.Nullable;
 import static java.util.stream.Collectors.toList;
 import net.minecraft.core.registries.BuiltInRegistries;
 
+
 class ForgePlatform extends AbstractPlatform implements MultiUserPlatform {
 
     private final ForgeWorldEdit mod;

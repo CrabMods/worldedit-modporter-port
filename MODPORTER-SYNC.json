@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "modporterRelease": "v0.5.4",
-  "release": "https://github.com/CrabMods/modporter/releases/tag/v0.5.4",
-  "producerSha256": "32492b8fc18f2e61c606b8e9b2b19ffd91e5e39655f51da44a3896f78a97441c",
+  "modporterRelease": "v0.5.5",
+  "release": "https://github.com/CrabMods/modporter/releases/tag/v0.5.5",
+  "producerSha256": "0f8e79d7885a3065c98127b6f81c98c40eec8fe459e948f8a5263b31537f630a",
   "target": "neoforge@26.1.2",
   "upstream": "https://github.com/EngineHub/WorldEdit.git",
   "upstreamCommit": "b04ab0e267285e51bcc064a25cf429f10f9b4aba",
-  "validationReceiptSha256": "b4301e9bd2ec0459b8542fb1359ad5026084bc2bf4f4fadf3c342555d4c22b13",
-  "sourcePayloadSha256": "91a081b457e95d826165e3a33a2f68dbea76f4f6fdb038fd0e57a76d61fcb548",
-  "previousBranchHead": "72f17186c69203e22a16571878bacda4aace2855"
+  "validationReceiptSha256": "1db60785569009e31c07f440d321e60e5f365679600b78b59031c1b9b2cddaff",
+  "sourcePayloadSha256": "ec77071a6dea42ae5e039938746159c3ef2eb9062cebe93d41f5d49a17c14a45",
+  "previousBranchHead": "be5858e6042b3d85567a7fee31be9af4eeb85af8"
 }
